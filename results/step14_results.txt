@@ -1,0 +1,15 @@
+metadata duplicate task IDs 0
+merge {'both': 5731, 'left_only': 0, 'right_only': 0}
+matched unique tasks 844
+eligible evaluations, tasks, workers 5396 797 1353
+         size      mean
+covered                
+0        3540  3.011299
+1        1856  3.008082
+task weighted          size      mean
+covered                
+0         538  3.026726
+1         259  3.024639
+within worker N 5207 workers 1164
+model ['desire', 'covered'] 5207 0.05328142157465549 [-0.02381630521822093, 0.13037914836753192] 0.17557362011789968
+model ['desire', 'covered', 'enjoyment', 'perceived'] 5207 0.0359721164465569 [-0.03145382758463981, 0.10339806047775361] 0.29572187245547576

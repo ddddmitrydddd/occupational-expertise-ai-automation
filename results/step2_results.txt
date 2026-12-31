@@ -1,0 +1,35 @@
+duplicates exact 19 task-rater 19
+n, workers,tasks,occupations 5731 1361 844 104
+           desire  expertise  capacity   core  enjoyment  security
+desire      1.000     -0.029     0.071 -0.081     -0.221    -0.135
+expertise  -0.029      1.000    -0.554  0.088      0.119     0.075
+capacity    0.071     -0.554     1.000 -0.061     -0.091    -0.064
+core       -0.081      0.088    -0.061  1.000      0.544     0.345
+enjoyment  -0.221      0.119    -0.091  0.544      1.000     0.342
+security   -0.135      0.075    -0.064  0.345      0.342     1.000
+               size      mean
+expertise                    
+(-0.001, 2.0]  1136  3.025528
+(2.0, 3.0]     1999  3.053027
+(3.0, 4.0]     2057  2.942635
+(4.0, 5.0]      539  2.977737
+expertise 5731
+           coef     lo     hi
+expertise -0.09 -0.138 -0.041
+expertise+capacity+physical+uncertainty+interpersonal 5731
+                coef     lo     hi
+expertise     -0.041 -0.096  0.014
+capacity       0.096  0.034  0.157
+physical       0.071  0.009  0.133
+uncertainty    0.053 -0.001  0.107
+interpersonal -0.093 -0.142 -0.045
+expertise+capacity+physical+uncertainty+interpersonal+core+enjoyment+security 5731
+                coef     lo     hi
+expertise     -0.017 -0.067  0.033
+capacity       0.081  0.025  0.137
+physical       0.038 -0.018  0.093
+uncertainty    0.057  0.008  0.106
+interpersonal -0.073 -0.117 -0.030
+core          -0.058 -0.095 -0.021
+enjoyment     -0.304 -0.347 -0.261
+security      -0.071 -0.112 -0.030

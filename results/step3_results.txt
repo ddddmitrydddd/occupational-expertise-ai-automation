@@ -1,0 +1,42 @@
+Expert ratings per task: {1: 21, 2: 476, 3: 331, 4: 18}
+Mean within-task SD 0.8089301882634683
+Paired tasks 825 mean absolute disagreement 1.0765656565656565
+Exact agreement 0.27535353535353535
+worker vs expert expertise correlation 0.1659439298725778
+Enjoyment by desire            size      mean
+enjoyment                
+1           941  3.654623
+2          1379  3.090645
+3          1602  2.812110
+4          1179  2.792197
+5           630  2.698413
+desire expertise+capacity+enjoyment+core+security 5731
+               0      0      1
+expertise -0.006 -0.056  0.043
+capacity   0.091  0.047  0.135
+enjoyment -0.305 -0.348 -0.263
+core      -0.059 -0.096 -0.022
+security  -0.071 -0.112 -0.029
+desire expertise+worker_expertise+capacity+enjoyment+core+security 5731
+                      0      0      1
+expertise         0.007 -0.042  0.055
+worker_expertise -0.141 -0.183 -0.099
+capacity          0.082  0.039  0.126
+enjoyment        -0.283 -0.326 -0.240
+core             -0.030 -0.068  0.009
+security         -0.054 -0.094 -0.013
+agency expertise+capacity+enjoyment+core+security 5731
+               0      0      1
+expertise  0.030 -0.017  0.078
+capacity  -0.101 -0.145 -0.057
+enjoyment  0.157  0.118  0.196
+core       0.103  0.063  0.142
+security   0.107  0.070  0.144
+agency expertise+worker_expertise+capacity+enjoyment+core+security 5731
+                      0      0      1
+expertise         0.001 -0.042  0.044
+worker_expertise  0.311  0.274  0.348
+capacity         -0.082 -0.121 -0.042
+enjoyment         0.107  0.070  0.144
+core              0.038  0.001  0.074
+security          0.070  0.034  0.106

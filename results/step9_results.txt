@@ -1,0 +1,12 @@
+tasks 2131 2131 missing keys 0
+workers 1500 1500 missing keys 0
+ratings 5731 844 missing keys 0
+experts 2038 846 missing keys 0
+worker-task right duplicate keys 0 unmatched 0
+worker-metadata right duplicate keys 0 unmatched 0
+expert-task right duplicate keys 0 unmatched 0
+worker-task duplicate pairs 0
+expert-task duplicate pairs 0
+singleton workers 175
+ICC(1,1) 0.2828856804064648 tasks 825 ratings 2017 effective raters 2.444704237284056 MSB 1.8950294362802909 MSW 0.9646951901565994
+approx reliability of mean at effective n 0.49093392868335745

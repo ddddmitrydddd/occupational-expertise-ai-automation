@@ -1,0 +1,25 @@
+metadata duplicate task IDs 0
+merge {'both': 5731, 'left_only': 0, 'right_only': 0}
+matched unique tasks 844
+eligible evaluations, tasks, workers 5396 797 1353
+         size      mean
+covered                
+0        3540  3.011299
+1        1856  3.008082
+task weighted          size      mean
+covered                
+0         538  3.026726
+1         259  3.024639
+within worker N 5207 workers 1164
+interaction enjoyment 5207 -0.06225525672280508 [-0.11662152267998047, -0.00788899076562969] 0.024808552225773894
+interaction perceived 5207 -0.03215681067493846 [-0.08980399781973364, 0.02549037646985671] 0.27425813552935463
+interaction sfi_percentile_within_occupation 5202 0.001695115528565102 [-0.0009236398113033222, 0.004313870868433526] 0.204554828669416
+group    n      coef        p  holm_p
+   11  598 -0.052606 0.731337     1.0
+   13 1115  0.119918 0.134317     1.0
+   15 1128  0.081249 0.238029     1.0
+   17  280  0.032711 0.865313     1.0
+   19  168  0.052242 0.767577     1.0
+   27  505 -0.146667 0.180182     1.0
+   41  222  0.212118 0.313202     1.0
+   43  952  0.042944 0.650839     1.0

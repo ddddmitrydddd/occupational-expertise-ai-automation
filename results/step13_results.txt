@@ -1,0 +1,16 @@
+task duplicates 0 good unique pairs 1380
+unmatched good keys 0
+                      size   sum     mean
+software_performable                     
+False                 9373     0  0.00000
+True                  9423  1380  0.14645
+                size  sum      mean
+quartile                           
+(-0.001, 25.0]  2578  393  0.152444
+(25.0, 50.0]    2484  336  0.135266
+(50.0, 75.0]    2195  305  0.138952
+(75.0, 100.0]   2159  345  0.159796
+mixed occupations 483 tasks 6246
+within occupation slope per 10 percentile -0.0006163740446547029 [-0.004373799950935013, 0.0031410518616256074] 0.7478197156538935
+occupation equal weighted difference -2.4226207292327886 -0.4761904761904745 WilcoxonResult(statistic=np.float64(52077.0), pvalue=np.float64(0.06346389534867702))
+all eligible 9416 covered 1379

@@ -1,0 +1,3 @@
+occupations 895
+[('tasks', 'n_tasks_onet', 0), ('eligible', 'n_tasks_software_performable', 0), ('covered', 'n_matched_tasks', 0)]
+missing delta by matched task count {0: 404}
