@@ -1,0 +1,10 @@
+import pandas as pd, numpy as np, statsmodels.formula.api as smf
+from pathlib import Path
+p=Path(__file__).resolve().parents[1] / 'data' / 'local'; w=pd.read_csv(p/'WORKBank_worker_desires.csv'); e=pd.read_csv(p/'WORKBank_expert_ratings.csv.txt').drop_duplicates();
+e=e.rename(columns={'Domain Expertise Requirement':'expertise','Automation Capacity Rating':'capacity','Human Agency Scale Rating':'expert_agency'}); a=e.groupby('Task ID').expertise.agg(['size','std']); print('Expert ratings per task:',a['size'].value_counts().sort_index().to_dict()); print('Mean within-task SD',a['std'].mean());
+# Pairwise agreement across independent raters, equal weight per task
+pairs=e.merge(e,on='Task ID'); pairs=pairs[pairs['User ID_x']<pairs['User ID_y']].copy(); pairs['diff']=(pairs.expertise_x-pairs.expertise_y).abs(); print('Paired tasks',pairs['Task ID'].nunique(),'mean absolute disagreement',pairs.groupby('Task ID')['diff'].mean().mean()); print('Exact agreement',pairs.assign(eq=pairs['diff']==0).groupby('Task ID').eq.mean().mean());
+d=w.rename(columns={'Automation Desire Rating':'desire','User ID':'worker','Occupation (O*NET-SOC Title)':'occupation','Core Skill Rating':'core','Enjoyment Rating':'enjoyment','Job Security Rating':'security','Domain Expertise Requirement':'worker_expertise','Human Agency Scale Rating':'agency'}).merge(e.groupby('Task ID')[['expertise','capacity','expert_agency']].mean(),on='Task ID'); print('worker vs expert expertise correlation',d[['worker_expertise','expertise']].corr().iloc[0,1]); print('Enjoyment by desire',d.groupby('enjoyment').desire.agg(['size','mean']));
+for outcome in ['desire','agency']:
+ for predictors in ['expertise+capacity+enjoyment+core+security','expertise+worker_expertise+capacity+enjoyment+core+security']:
+  cols=[outcome]+predictors.split('+'); z=d[['worker','Task ID']+cols].dropna().copy(); z[cols]-=z.groupby('worker')[cols].transform('mean'); m=smf.ols(outcome+'~'+predictors+'-1',z).fit(cov_type='cluster',cov_kwds={'groups':np.column_stack([pd.factorize(z.worker)[0],pd.factorize(z['Task ID'])[0]])}); print(outcome,predictors,len(z)); print(pd.concat([m.params,m.conf_int()],axis=1).round(3))
